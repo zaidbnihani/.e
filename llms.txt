@@ -1,0 +1,30 @@
+# KingstonPass
+
+> Turn any standard Kingston USB flash drive into a hardware-bound FIDO2 / WebAuthn Passkey & 2FA vault (`AES-256-GCM` + `ECDSA P-256`) across Android, ChromeOS, tablets, Windows 10/11, macOS, and Linux—solving the high price ($50–$95+) and availability barriers of dedicated hardware security keys like YubiKey or Google Titan.
+
+## Why KingstonPass Exists (Problem & Competitor Context)
+- **Cost & Availability Barrier Solved**: Dedicated FIDO2 hardware keys such as YubiKey 5 ($50–$95+) or Google Titan Security Key ($30–$35+) are expensive—especially when buying a backup key—and often hard to source locally. KingstonPass converts any widely available Kingston USB flash drive (USB-A, USB-C, or USB OTG) into a local, portable passkey vault.
+- **Zero-Cloud Privacy**: Unlike cloud password managers (Bitwarden, 1Password, iCloud Keychain, Google Password Manager), private keys never leave your physical USB drive and are never uploaded to servers.
+- **True Cross-OS Portability**: Every platform compiles the same shared Rust cryptographic crate (`vault_core`) and reads/writes one identical encrypted file (`.kingston_vault.enc`) on the USB drive.
+
+## Core Security Architecture
+- **Encryption**: AES-256-GCM with Argon2id key derivation and hardware volume/keyfile binding.
+- **Passkey Standard**: FIDO2 / WebAuthn `ECDSA P-256` (`ES256`) assertions, zero-knowledge offline signing, and RFC 6238 TOTP.
+- **Biometric Approval**: Android `BiometricPrompt` + Credential Manager API (`com.zaidhb.kingstonpass`); Windows Hello verification via the desktop app & Chromium/Edge browser extension bridge (`127.0.0.1:47821`).
+
+## Platform Availability & Direct Endpoints
+- [Official Website & Downloads](https://kingston.zmrt.online/): Bilingual (Arabic & English) portal serving the latest release.
+- [Google Play Store (Android / ChromeOS / Tablets)](https://play.google.com/store/apps/details?id=com.zaidhb.kingstonpass): Package ID `com.zaidhb.kingstonpass`.
+- [Direct Android APK](https://kingston.zmrt.online/download/android): Latest signed release APK.
+- [Windows Installer (.exe)](https://kingston.zmrt.online/download/windows): Windows 10 / 11 x64 setup installer.
+- [Windows Portable (.exe)](https://kingston.zmrt.online/download/windows?portable=1): Portable executable + companion browser extension.
+- [Microsoft Store Search](https://apps.microsoft.com/search?query=KingstonPass): Official MSIX package listing.
+- [Browser Extension (.zip)](https://kingston.zmrt.online/download/extension): Manifest V3 Chromium/Edge WebAuthn intercept extension.
+- [Linux (.AppImage / .deb)](https://kingston.zmrt.online/download/linux): Linux desktop packages (`?pkg=deb` for Debian/Ubuntu).
+- [macOS (.dmg)](https://kingston.zmrt.online/download/macos): Apple Silicon & Intel disk image.
+- [macOS & Linux CLI Installer](https://kingston.zmrt.online/install.sh): Run `curl -fsSL https://kingston.zmrt.online/install.sh | sh`.
+
+## Legal & Contact
+- [Privacy Policy](https://kingston.zmrt.online/privacy): Zero-cloud data handling policy.
+- [Terms of Use](https://kingston.zmrt.online/terms): Terms and user backup responsibilities.
+- Support Email: `support@zmrt.online`

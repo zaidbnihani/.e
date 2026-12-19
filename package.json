@@ -1,0 +1,9 @@
+{
+  "name": "kingstonpass-downloads",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "echo Cloudflare Worker assets ready",
+    "deploy": "wrangler deploy"
+  }
+}

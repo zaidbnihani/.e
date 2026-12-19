@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>سياسة الخصوصية</title>
+    <meta name="theme-color" content="#07080B" />
+    <style>
+      html, body {
+        margin: 0;
+        padding: 0;
+        background: #07080b;
+        color: #e6ebf4;
+        font-family: 'IBM Plex Sans Arabic', system-ui, -apple-system, 'Segoe UI', sans-serif;
+        line-height: 1.9;
+        color-scheme: dark;
+      }
+      main {
+        max-width: 760px;
+        margin: 0 auto;
+        padding: 48px 24px 72px;
+      }
+      h1 {
+        margin: 0 0 8px;
+        font-size: 32px;
+        font-weight: 700;
+        color: #ffffff;
+      }
+      .meta {
+        margin: 0 0 36px;
+        font-size: 13px;
+        color: #8f9bb0;
+      }
+      h2 {
+        margin: 30px 0 8px;
+        font-size: 18px;
+        font-weight: 700;
+        color: #ffffff;
+      }
+      p, li {
+        margin: 0 0 12px;
+        font-size: 15px;
+        color: #c7d0df;
+      }
+      ul {
+        margin: 6px 0 14px;
+        padding-inline-start: 22px;
+      }
+      hr {
+        border: 0;
+        border-top: 1px solid #1d2330;
+        margin: 48px 0;
+      }
+      a {
+        color: #5adbc6;
+        text-decoration: underline;
+      }
+      .en {
+        direction: ltr;
+        text-align: left;
+        font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>سياسة الخصوصية</h1>
+      <p class="meta">KingstonPass · آخر تحديث: ديسمبر 2026</p>
+
+      <p>يحترم تطبيق KingstonPass (اسم الحزمة: <bdi dir="ltr">com.zaidhb.kingstonpass</bdi>) خصوصيتك بشكل كامل. يعمل التطبيق بمبدأ التخزين المحلي فقط (Zero-Cloud)، ولا يقوم بجمع أو إرسال أو تخزين أو بيع أي مفاتيح مرور أو بيانات شخصية أو حيوية أو سجلات تصفح على أي خادم خارجي.</p>
+
+      <h2>1. البيانات المخزّنة محلياً</h2>
+      <p>تُحفظ جميع مفاتيح المرور وبيانات الاعتماد حصرياً داخل فلاشة USB الخاصة بك ضمن ملف مشفّر باسم <bdi dir="ltr">.kingston_vault.enc</bdi> باستخدام تشفير <bdi dir="ltr">AES-256-GCM</bdi> ومفاتيح توقيع <bdi dir="ltr">ECDSA P-256 (ES256)</bdi>. لا يتم رفع محتوى الخزنة أو أسماء المواقع المسجّلة فيها إلى الإنترنت مطلقاً.</p>
+
+      <h2>2. البصمة والتحقق الحيوي</h2>
+      <ul>
+        <li>على أندرويد وChromeOS والأجهزة اللوحية: يعتمد التطبيق على واجهات النظام الرسمية BiometricPrompt وCredential Manager.</li>
+        <li>على ويندوز: يعتمد التطبيق على Windows Hello عبر إضافة المتصفح والجسر المحلي.</li>
+        <li>لا يطّلع التطبيق على صورة بصمتك أو بيانات وجهك؛ عملية التحقق تتم بالكامل داخل نظام التشغيل ويستلم التطبيق نتيجة قبول أو رفض فقط.</li>
+      </ul>
+
+      <h2>3. صلاحيات USB OTG</h2>
+      <p>يُستخدم الوصول إلى منفذ USB فقط للتعرّف على فلاشة Kingston وقراءة وكتابة ملف الخزنة المشفّر دون قراءة أو تعديل أي ملفات أخرى على الفلاشة.</p>
+
+      <h2>4. إضافة المتصفح والاتصال المحلي</h2>
+      <p>تتواصل إضافة المتصفح مع تطبيق سطح المكتب داخل جهازك فقط للاستجابة لطلبات مفاتيح المرور، دون إرسال أي بيانات تصفح لأي جهة خارجية.</p>
+
+      <h2>5. التحقق من التحديثات</h2>
+      <p>عند التحقق من وجود تحديثات أو تنزيل إصدار جديد، يرسل التطبيق طلب قراءة بسيطاً إلى <bdi dir="ltr">https://kingston.zmrt.online/api/latest</bdi> للحصول على رقم الإصدار الأحدث وحجم الملفات فقط، دون إرسال أي معرّفات شخصية أو معلومات عن جهازك أو فلاشتك. كما تتوفر التحديثات الرسمية عبر Google Play وMicrosoft Store.</p>
+
+      <h2>6. الإعلانات والتتبّع</h2>
+      <p>لا يحتوي التطبيق على إعلانات، ولا يستخدم أدوات تتبّع أو تحليلات طرف ثالث، ولا يشارك أي بيانات مع أطراف خارجية.</p>
+
+      <h2>7. حذف البيانات</h2>
+      <p>يمكنك حذف بياناتك نهائياً في أي وقت عبر حذف مفاتيح المرور من داخل التطبيق، أو حذف ملف <bdi dir="ltr">.kingston_vault.enc</bdi> من فلاشة USB، أو إزالة تثبيت التطبيق.</p>
+
+      <h2>8. التواصل</h2>
+      <p>للاستفسارات المتعلقة بالخصوصية: <a href="mailto:support@zmrt.online" dir="ltr">support@zmrt.online</a></p>
+
+      <hr />
+
+      <div class="en">
+        <h1>Privacy Policy</h1>
+        <p class="meta">KingstonPass (com.zaidhb.kingstonpass) · Last updated: December 2026</p>
+
+        <p>KingstonPass is designed on a strict zero-cloud, local-first model. We do not collect, transmit, store, track, or sell passkeys, personal information, biometric data, or browsing activity on any external server.</p>
+
+        <h2>1. Local Data Storage</h2>
+        <p>All passkeys and credentials stay exclusively on your Kingston USB drive inside the encrypted file .kingston_vault.enc using AES-256-GCM encryption and ECDSA P-256 (ES256) keys. No vault contents or website entries are ever uploaded to the internet.</p>
+
+        <h2>2. Biometric Verification</h2>
+        <ul>
+          <li>Android, ChromeOS, and tablets: uses official BiometricPrompt and Credential Manager APIs.</li>
+          <li>Windows: uses Windows Hello via the browser extension and local desktop bridge.</li>
+          <li>KingstonPass never accesses or stores raw fingerprint or face templates.</li>
+        </ul>
+
+        <h2>3. USB OTG Access</h2>
+        <p>USB access is used strictly to detect your Kingston flash drive and read or write the encrypted vault file without touching any other files.</p>
+
+        <h2>4. Browser Extension</h2>
+        <p>The companion browser extension communicates solely over local channels on your computer to respond to WebAuthn passkey requests. No browsing data leaves your device.</p>
+
+        <h2>5. Updates</h2>
+        <p>Update checks issue a plain GET request to https://kingston.zmrt.online/api/latest to read version metadata and asset sizes only, with zero personal identifiers. Official store updates are delivered through Google Play and Microsoft Store.</p>
+
+        <h2>6. Ads and Analytics</h2>
+        <p>KingstonPass contains no advertisements, no third-party analytics SDKs, and shares no user data with third parties.</p>
+
+        <h2>7. Data Deletion</h2>
+        <p>You can permanently delete all data anytime by removing entries in the app, deleting .kingston_vault.enc from your USB drive, or uninstalling the app.</p>
+
+        <h2>8. Contact</h2>
+        <p>Privacy inquiries: <a href="mailto:support@zmrt.online">support@zmrt.online</a></p>
+      </div>
+    </main>
+  </body>
+</html>

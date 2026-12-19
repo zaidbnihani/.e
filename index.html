@@ -1,0 +1,1289 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KingstonPass — تحويل فلاشة USB لمفتاح أمان | بديل YubiKey</title>
+    <meta name="description" content="حوّل فلاشة Kingston USB إلى مفتاح أمان عتادي FIDO2 لمفاتيح المرور بدون تكلفة YubiKey أو Google Titan، وتشفير AES-256 محلي لأندرويد وويندوز وماك ولينكس." />
+    <meta name="keywords" content="مفتاح أمان USB, تحويل فلاشة USB إلى مفتاح أمان, بديل YubiKey رخيص, بديل Google Titan, مفاتيح المرور Passkeys, خزنة مفاتيح مرور محلية, FIDO2, WebAuthn, YubiKey alternative, turn USB flash drive into security key, cheap hardware security key, KingstonPass" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+    <link rel="canonical" href="https://kingston.zmrt.online/" />
+    <link rel="alternate" type="text/plain" title="LLM & AI Search Summary" href="https://kingston.zmrt.online/llms.txt" />
+    <meta property="og:site_name" content="KingstonPass" />
+    <meta property="og:title" content="KingstonPass — تحويل فلاشة USB إلى مفتاح أمان | بديل YubiKey" />
+    <meta property="og:description" content="حل مشكلة السعر المرتفع لمفاتيح الأمان المادية: حوّل فلاشة Kingston USB إلى خزنة مفاتيح مرور FIDO2 بتشفير AES-256-GCM عبر أندرويد وويندوز وماك ولينكس." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://kingston.zmrt.online/" />
+    <meta property="og:locale" content="ar_AR" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:image" content="https://kingston.zmrt.online/hero-dark.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="KingstonPass — Hardware USB Passkeys Vault & YubiKey Alternative" />
+    <meta name="twitter:description" content="Turn your Kingston USB drive into a hardware FIDO2 passkey vault across Android, ChromeOS, Windows, macOS, and Linux with zero cloud sync." />
+    <meta name="twitter:image" content="https://kingston.zmrt.online/hero-dark.jpg" />
+    <meta name="theme-color" content="#07080B" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "SoftwareApplication",
+            "name": "KingstonPass",
+            "applicationCategory": "SecurityApplication",
+            "operatingSystem": "Android, ChromeOS, Windows 10, Windows 11, macOS, Linux",
+            "softwareVersion": "1.0.0",
+            "url": "https://kingston.zmrt.online/",
+            "downloadUrl": "https://kingston.zmrt.online/#downloads",
+            "screenshot": "https://kingston.zmrt.online/hero-dark.jpg",
+            "description": "خزنة مفاتيح مرور عتادية تحول فلاشة Kingston USB إلى مفتاح أمان FIDO2 / WebAuthn ES256 وتشفير AES-256-GCM محلياً بدون سحابة، كبديل اقتصادي لمفاتيح الأمان الباهظة مثل YubiKey و Google Titan.",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            },
+            "author": {
+              "@type": "Person",
+              "name": "Zaid Bnihani",
+              "email": "support@zmrt.online"
+            }
+          },
+          {
+            "@type": "HowTo",
+            "name": "طريقة تحويل فلاشة Kingston USB إلى مفتاح أمان لمفاتيح المرور (Passkeys)",
+            "description": "استخدم فلاشتك الحالية كبديل منخفض التكلفة لمفاتيح YubiKey و Titan عبر تطبيق KingstonPass.",
+            "step": [
+              {
+                "@type": "HowToStep",
+                "position": 1,
+                "name": "توصيل فلاشة Kingston USB",
+                "text": "أدخل فلاشة Kingston في الهاتف عبر USB OTG أو في منفذ الحاسوب ليتم التعرف عليها تلقائياً وتهيئة ملف .kingston_vault.enc المشفر."
+              },
+              {
+                "@type": "HowToStep",
+                "position": 2,
+                "name": "التحقق بالبصمة والتوقيع العتادي",
+                "text": "عند تسجيل الدخول بدون كلمة مرور، وافق ببصمة أندرويد أو Windows Hello ليوقع التطبيق طلب WebAuthn بمفتاح ECDSA P-256 محلياً."
+              },
+              {
+                "@type": "HowToStep",
+                "position": 3,
+                "name": "حمل مفاتيحك على جميع الأنظمة",
+                "text": "انقل نفس الفلاشة بين أندرويد و ChromeOS وويندوز وماك ولينكس بدون سحابة أو اشتراكات شهرية."
+              }
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "كيف يحل KingstonPass مشكلة ارتفاع سعر مفاتيح الأمان المادية مثل YubiKey؟",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "تتراوح أسعار مفاتيح YubiKey 5 بين 50 و95 دولاراً للمفتاح الواحد (وأكثر عند شراء مفتاح احتياطي)، بينما يتيح KingstonPass تحويل أي فلاشة Kingston USB متوفرة بسعر منخفض إلى خزنة مفاتيح مرور مشفرة بمعيار ES256 و AES-256-GCM."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "هل مفاتيح المرور التي أنشئها على أندرويد تعمل على ويندوز وماك ولينكس؟",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "نعم مباشرة. جميع النسخ تعتمد نفس مكتبة التشفير vault_core المكتوبة بـ Rust وتقرأ وتكتب نفس ملف .kingston_vault.enc داخل فلاشة Kingston."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "كيف أحول فلاشة Kingston USB عادية إلى مفتاح أمان لمفاتيح المرور؟",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "ثبّت KingstonPass على هاتفك أو حاسوبك ووصل الفلاشة؛ ينشئ التطبيق ملف خزنة مخفي ومشفّر (.kingston_vault.enc) مرتبط برقم الفلاشة ويتولى توقيع طلبات Passkeys ورموز 2FA محلياً."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "هل تُرفع أي مفاتيح مرور أو بيانات شخصية إلى خوادم zmrt.online؟",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "لا. المفاتيح المشفّرة تبقى حصرياً داخل فلاشة USB الخاصة بك بتشفير AES-256-GCM ومفاتيح ECDSA P-256 (ES256)."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --bg: #07080b;
+        --band: #0b0d13;
+        --surface: #0e1117;
+        --surface-elevated: #141923;
+        --surface-deep: #050609;
+        --ink: #f3f6fb;
+        --muted: #98a3b6;
+        --subtle: #6d788b;
+        --line: #1d2330;
+        --line-strong: #2c3548;
+        --cobalt: #175ddc;
+        --cobalt-hover: #256cf0;
+        --cobalt-soft: rgba(23, 93, 220, 0.16);
+        --mint: #5adbc6;
+        --font-ar: 'IBM Plex Sans Arabic', 'Plus Jakarta Sans', system-ui, sans-serif;
+        --font-en: 'Plus Jakarta Sans', system-ui, sans-serif;
+        --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+      }
+
+      *, *::before, *::after { box-sizing: border-box; }
+      html { scroll-behavior: smooth; color-scheme: dark; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: var(--font-ar);
+        -webkit-font-smoothing: antialiased;
+        line-height: 1.55;
+        overflow-x: hidden;
+      }
+      html[lang="en"] body { font-family: var(--font-en); }
+      a { color: inherit; text-decoration: none; }
+      button { font: inherit; color: inherit; }
+
+      .wrap {
+        max-width: 1160px;
+        margin: 0 auto;
+        padding: 0 20px;
+      }
+      @media (min-width: 640px) { .wrap { padding: 0 32px; } }
+
+      /* Sticky Obsidian Header */
+      .topbar {
+        position: sticky;
+        top: 0;
+        z-index: 30;
+        height: 66px;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        background: rgba(7, 8, 11, 0.96);
+        backdrop-filter: blur(14px);
+        -webkit-backdrop-filter: blur(14px);
+      }
+      .topbar-inner {
+        height: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 18px;
+      }
+      .brand {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        font-weight: 700;
+        font-size: 17px;
+        letter-spacing: -0.02em;
+        white-space: nowrap;
+        flex-shrink: 0;
+      }
+      .brand svg.brand-mark {
+        width: 28px;
+        height: 28px;
+        display: block;
+        border-radius: 7px;
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        flex-shrink: 0;
+      }
+      .nav {
+        display: none;
+        align-items: center;
+        gap: 26px;
+        font-size: 13.5px;
+        font-weight: 500;
+        color: var(--muted);
+      }
+      .nav a { transition: color 0.15s ease; white-space: nowrap; }
+      .nav a:hover { color: var(--ink); }
+      @media (min-width: 768px) { .nav { display: flex; } }
+
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        min-height: 44px;
+        padding: 0 20px;
+        border-radius: 12px;
+        font-size: 13.5px;
+        font-weight: 600;
+        border: 1px solid transparent;
+        cursor: pointer;
+        white-space: nowrap;
+        flex-shrink: 0;
+        transition: background 0.16s ease, border-color 0.16s ease, color 0.16s ease, transform 0.16s ease;
+      }
+      .btn:active { transform: translateY(1px); }
+      .btn-sm { min-height: 38px; padding: 0 16px; font-size: 12.5px; border-radius: 10px; }
+      .btn-primary {
+        background: var(--cobalt);
+        color: #ffffff;
+        box-shadow: 0 8px 28px rgba(23, 93, 220, 0.32);
+      }
+      .btn-primary:hover { background: var(--cobalt-hover); }
+      .btn-white {
+        background: #f3f6fb;
+        color: #07080b;
+        width: 100%;
+      }
+      .btn-white:hover { background: #ffffff; }
+      .btn-outline {
+        background: var(--surface-elevated);
+        color: var(--ink);
+        border-color: var(--line-strong);
+      }
+      .btn-outline:hover {
+        background: #1b2230;
+        border-color: #3d4a63;
+      }
+
+      /* Hero */
+      .hero {
+        position: relative;
+        padding: 46px 0 60px;
+        background:
+          radial-gradient(62% 45% at 50% 0%, rgba(23, 93, 220, 0.18) 0%, rgba(7, 8, 11, 0) 70%),
+          var(--bg);
+      }
+      @media (min-width: 640px) { .hero { padding: 60px 0 74px; } }
+      .hero-head { max-width: 780px; margin: 0 auto; text-align: center; }
+      .hero-meta {
+        display: inline-flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        font-size: 12.5px;
+        font-weight: 500;
+        color: var(--muted);
+        margin-bottom: 16px;
+      }
+      .hero-meta .ver {
+        color: var(--mint);
+        font-family: var(--font-mono);
+        font-size: 12px;
+        font-weight: 600;
+        font-variant-numeric: tabular-nums;
+      }
+      h1 {
+        margin: 0 0 18px;
+        font-size: clamp(2.15rem, 4.6vw, 3.7rem);
+        line-height: 1.12;
+        font-weight: 700;
+        color: #ffffff;
+        text-wrap: balance;
+      }
+      html[lang="en"] h1 { letter-spacing: -0.032em; }
+      .hero-lead {
+        margin: 0 auto 30px;
+        max-width: 60ch;
+        font-size: 16px;
+        line-height: 1.72;
+        color: var(--muted);
+      }
+      .hero-actions {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: center;
+        gap: 12px;
+      }
+      .hero-actions .btn { min-height: 48px; padding: 0 26px; font-size: 14px; }
+
+      .showcase {
+        position: relative;
+        max-width: 980px;
+        margin: 44px auto 0;
+        border-radius: 24px;
+        overflow: hidden;
+        background: #040507;
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        box-shadow:
+          0 32px 80px rgba(0, 0, 0, 0.72),
+          0 0 0 1px rgba(23, 93, 220, 0.12);
+      }
+      .showcase img {
+        width: 100%;
+        aspect-ratio: 16 / 9;
+        object-fit: cover;
+        display: block;
+      }
+
+      .proof-strip {
+        max-width: 980px;
+        margin: 34px auto 0;
+        padding-top: 26px;
+        border-top: 1px solid var(--line);
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+      @media (min-width: 640px) {
+        .proof-strip { grid-template-columns: repeat(3, 1fr); gap: 0; }
+        .proof-item { padding: 0 24px; }
+        html[dir="rtl"] .proof-item:not(:last-child) { border-left: 1px solid var(--line); }
+        html[dir="ltr"] .proof-item:not(:last-child) { border-right: 1px solid var(--line); }
+      }
+      .proof-item h3 { margin: 0 0 5px; font-size: 14.5px; font-weight: 700; color: #ffffff; }
+      .proof-item p { margin: 0; font-size: 12.8px; color: var(--muted); line-height: 1.65; }
+
+      /* Sections */
+      .band-alt {
+        background: var(--band);
+        border-top: 1px solid var(--line);
+        border-bottom: 1px solid var(--line);
+        padding: 68px 0;
+      }
+      .band-dark { padding: 68px 0; background: var(--bg); }
+      .section-head {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: flex-end;
+        justify-content: space-between;
+        gap: 16px;
+        margin-bottom: 36px;
+      }
+      .kicker {
+        margin: 0 0 8px;
+        font-size: 12px;
+        font-weight: 600;
+        color: var(--mint);
+        letter-spacing: 0.02em;
+      }
+      h2 {
+        margin: 0;
+        font-size: clamp(1.6rem, 2.9vw, 2.2rem);
+        font-weight: 700;
+        line-height: 1.2;
+        color: #ffffff;
+      }
+      html[lang="en"] h2 { letter-spacing: -0.025em; }
+      .section-meta {
+        font-size: 12.5px;
+        color: var(--muted);
+        font-family: var(--font-mono);
+        font-variant-numeric: tabular-nums;
+      }
+
+      /* Download Bento */
+      .dl-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+      @media (min-width: 1024px) {
+        .dl-grid { grid-template-columns: repeat(12, 1fr); }
+        .col-7 { grid-column: span 7; }
+        .col-5 { grid-column: span 5; }
+        .col-12 { grid-column: span 12; }
+      }
+
+      .dl-grid > * { min-width: 0; }
+      .card {
+        min-width: 0;
+        border-radius: 22px;
+        background: var(--surface);
+        border: 1px solid var(--line);
+        padding: 26px;
+        transition: border-color 0.18s ease;
+      }
+      .card.is-highlighted {
+        border-color: var(--cobalt);
+        box-shadow: 0 0 0 1px rgba(23, 93, 220, 0.25), 0 18px 42px rgba(23, 93, 220, 0.14);
+      }
+      @media (min-width: 640px) { .card { padding: 32px; } }
+      .card-kicker {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 12px;
+        font-weight: 500;
+        color: var(--muted);
+        margin-bottom: 12px;
+      }
+      .card-kicker svg { width: 20px; height: 20px; flex-shrink: 0; }
+      .card h3 { margin: 0 0 9px; font-size: 22px; font-weight: 700; color: #ffffff; }
+      .card p { margin: 0 0 22px; font-size: 14px; color: var(--muted); line-height: 1.68; }
+
+      .android-card {
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+      }
+      @media (min-width: 640px) {
+        .android-card { flex-direction: row; align-items: center; justify-content: space-between; }
+      }
+      .android-main { flex: 1; min-width: 0; }
+      .btn-row { display: flex; flex-wrap: wrap; gap: 10px; }
+
+      .qr-box {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        padding-top: 18px;
+        border-top: 1px solid var(--line);
+        flex-shrink: 0;
+      }
+      @media (min-width: 640px) {
+        .qr-box { flex-direction: column; border-top: 0; padding-top: 0; gap: 10px; }
+      }
+      .qr-frame {
+        width: 128px;
+        height: 128px;
+        border-radius: 16px;
+        background: #ffffff;
+        padding: 9px;
+        box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+        flex-shrink: 0;
+      }
+      @media (min-width: 640px) { .qr-frame { width: 140px; height: 140px; } }
+      .qr-frame svg { width: 100%; height: 100%; display: block; }
+      .qr-caption {
+        font-size: 11.5px;
+        font-weight: 500;
+        color: var(--muted);
+        max-width: 146px;
+        line-height: 1.5;
+      }
+      @media (min-width: 640px) { .qr-caption { text-align: center; } }
+
+      .win-card {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+      }
+      .win-links {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        margin-top: 14px;
+        font-size: 12.5px;
+        font-weight: 500;
+        color: var(--muted);
+      }
+      .win-links a { text-decoration: underline; text-underline-offset: 4px; transition: color 0.15s ease; }
+      .win-links a:hover { color: var(--mint); }
+
+      /* Terminal CLI Card */
+      .cli-card {
+        background: linear-gradient(180deg, #101520 0%, #0a0d14 100%);
+        border: 1px solid #263147;
+      }
+      .cli-top {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        margin-bottom: 18px;
+      }
+      .cli-kicker {
+        display: inline-flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 8px;
+        font-size: 12px;
+        color: var(--muted);
+        margin-bottom: 8px;
+      }
+      .cli-kicker svg { width: 16px; height: 16px; }
+      .cli-card h3 { color: #ffffff; margin: 0; font-size: 20px; }
+
+      .tabs {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 4px;
+        padding: 4px;
+        border-radius: 12px;
+        background: #07090e;
+        border: 1px solid var(--line);
+      }
+      .tab {
+        padding: 6px 12px;
+        border: 0;
+        border-radius: 8px;
+        background: transparent;
+        color: var(--muted);
+        font-size: 12px;
+        font-weight: 500;
+        cursor: pointer;
+        white-space: nowrap;
+        transition: background 0.14s ease, color 0.14s ease;
+      }
+      .tab:hover { color: #ffffff; }
+      .tab.active { background: #1e2738; color: #ffffff; }
+
+      .cmd-bar {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        padding: 14px 16px;
+        border-radius: 14px;
+        background: var(--surface-deep);
+        border: 1px solid #222b3d;
+        min-width: 0;
+      }
+      @media (min-width: 640px) {
+        .cmd-bar { flex-direction: row; align-items: center; }
+      }
+      .cmd-bar code {
+        flex: 1;
+        min-width: 0;
+        font-family: var(--font-mono);
+        font-size: 13px;
+        color: #e6edf9;
+        overflow-x: auto;
+        white-space: nowrap;
+        direction: ltr;
+        text-align: left;
+        padding-bottom: 2px;
+      }
+      .cli-foot {
+        margin-top: 16px;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 14px;
+        font-size: 12px;
+        color: var(--muted);
+      }
+      .cli-direct { display: flex; align-items: center; gap: 16px; color: #dce6f7; direction: ltr; }
+      .cli-direct a { text-decoration: underline; text-underline-offset: 4px; }
+      .cli-direct a:hover { color: var(--mint); }
+
+      /* Steps */
+      .steps {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 28px;
+      }
+      @media (min-width: 768px) { .steps { grid-template-columns: repeat(3, 1fr); } }
+      .step { border-top: 2px solid var(--line-strong); padding-top: 22px; }
+      .step:first-child { border-top-color: var(--cobalt); }
+      .step-num {
+        font-family: var(--font-mono);
+        font-size: 12px;
+        font-weight: 700;
+        color: var(--mint);
+        margin: 0 0 8px;
+        font-variant-numeric: tabular-nums;
+      }
+      .step h3 { margin: 0 0 8px; font-size: 18px; font-weight: 700; color: #ffffff; }
+      .step p { margin: 0; font-size: 14px; color: var(--muted); line-height: 1.68; }
+
+      /* Compatibility Table */
+      .compat-table { display: none; width: 100%; border-collapse: collapse; font-size: 14px; }
+      @media (min-width: 768px) { .compat-table { display: table; } }
+      .compat-table th {
+        padding: 13px 0;
+        font-size: 12px;
+        font-weight: 600;
+        color: var(--muted);
+        border-bottom: 1px solid var(--line-strong);
+        text-align: start;
+      }
+      .compat-table td {
+        padding: 17px 0;
+        border-bottom: 1px solid var(--line);
+        color: var(--muted);
+      }
+      .compat-table td.strong { color: #ffffff; font-weight: 600; }
+      .compat-table td.mono { font-family: var(--font-mono); font-size: 13px; color: var(--mint); }
+      .compat-mobile { border-top: 1px solid var(--line); }
+      @media (min-width: 768px) { .compat-mobile { display: none; } }
+      .compat-row {
+        padding: 16px 0;
+        border-bottom: 1px solid var(--line);
+      }
+      .compat-row-top {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        margin-bottom: 4px;
+        color: #ffffff;
+      }
+      .compat-row p { margin: 3px 0 0; font-size: 12.5px; color: var(--muted); }
+      .mono-inline { font-family: var(--font-mono); color: #dce6f7; }
+
+      /* FAQ */
+      .faq-wrap { max-width: 820px; margin: 0 auto; }
+      .faq-list { border-top: 1px solid var(--line-strong); }
+      .faq-item { border-bottom: 1px solid var(--line); }
+      .faq-q {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        padding: 20px 0;
+        background: transparent;
+        border: 0;
+        text-align: start;
+        font-size: 15px;
+        font-weight: 600;
+        color: #f3f6fb;
+        cursor: pointer;
+        transition: color 0.15s ease;
+      }
+      .faq-q:hover { color: var(--mint); }
+      .faq-q svg { width: 16px; height: 16px; flex-shrink: 0; color: var(--muted); transition: transform 0.2s ease; }
+      .faq-item.open .faq-q svg { transform: rotate(180deg); color: var(--mint); }
+      .faq-a { display: none; margin: 0 0 20px; font-size: 14px; color: var(--muted); line-height: 1.75; }
+      .faq-item.open .faq-a { display: block; }
+
+      /* Footer */
+      footer {
+        background: var(--band);
+        border-top: 1px solid var(--line);
+        padding: 38px 0;
+      }
+      .foot-inner {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+        font-size: 12.5px;
+        color: var(--muted);
+      }
+      .foot-links { display: flex; flex-wrap: wrap; align-items: center; gap: 22px; }
+      .foot-links a { transition: color 0.15s ease; }
+      .foot-links a:hover { color: #ffffff; }
+    </style>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="wrap topbar-inner">
+        <a href="#top" class="brand">
+          <svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" aria-hidden="true">
+            <rect width="108" height="108" rx="24" fill="#0B101B" />
+            <circle cx="54" cy="54" r="54" fill="#175DDC" fill-opacity="0.24" />
+            <path d="M54,22 L78,31 V53 C78,69 67.5,81.5 54,86 C40.5,81.5 30,69 30,53 V31 Z" fill="#175DDC" />
+            <path d="M54,26 L73,33.5 V53 C73,66 64.5,76.8 54,80.8 Z" fill="#60A5FA" fill-opacity="0.35" />
+            <path d="M54,41 A7,7 0 1,0 54,55 A7,7 0 1,0 54,41 Z M50.5,53 H57.5 V67 H50.5 Z" fill="#FFFFFF" />
+          </svg>
+          <span>KingstonPass</span>
+        </a>
+        <nav class="nav">
+          <a href="#downloads" data-i18n="nav_downloads">التنزيلات</a>
+          <a href="#how-it-works" data-i18n="nav_how">طريقة العمل</a>
+          <a href="#comparison" data-i18n="nav_compare">المقارنة</a>
+          <a href="#compatibility" data-i18n="nav_compat">التوافق</a>
+          <a href="#faq" data-i18n="nav_faq">الأسئلة الشائعة</a>
+        </nav>
+        <a href="#downloads" class="btn btn-primary btn-sm" data-i18n="nav_cta">تنزيل الآن</a>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="wrap">
+          <div class="hero-head">
+            <div class="hero-meta">
+              <span class="ver" id="release-tag">v1.0.0</span>
+              <span aria-hidden="true">·</span>
+              <span id="detected-os" data-i18n="meta_os">أندرويد · ChromeOS · ويندوز · macOS · Linux</span>
+            </div>
+            <h1 data-i18n="hero_title">مفاتيح مرورك على فلاشتك. معك على كل نظام.</h1>
+            <p class="hero-lead" data-i18n="hero_lead">
+              حوّل فلاشة Kingston USB إلى مفتاح أمان عتادي لمفاتيح المرور (Passkeys) والمصادقة الثنائية بدون تكلفة المفاتيح الباهظة مثل YubiKey و Google Titan — بنفس ملف التشفير المحلي على أندرويد و ChromeOS وويندوز و macOS و Linux.
+            </p>
+            <div class="hero-actions">
+              <a href="#downloads" class="btn btn-primary" data-i18n="hero_cta">تنزيل KingstonPass</a>
+              <button type="button" id="lang-toggle" class="btn btn-outline">English</button>
+            </div>
+          </div>
+
+          <div class="showcase" id="hero-showcase">
+            <img src="/hero-dark.jpg" alt="KingstonPass matte black anodized USB security key" onerror="this.style.display='none';document.getElementById('hero-fallback').style.display='flex';" />
+            <div id="hero-fallback" style="display:none;aspect-ratio:16/9;flex-direction:column;align-items:center;justify-content:center;gap:12px;background:#0e1117;color:#98a3b6;">
+              <svg width="56" height="56" viewBox="0 0 108 108" aria-hidden="true">
+                <rect width="108" height="108" rx="24" fill="#0B101B" />
+                <path d="M54,22 L78,31 V53 C78,69 67.5,81.5 54,86 C40.5,81.5 30,69 30,53 V31 Z" fill="#175DDC" />
+                <path d="M54,41 A7,7 0 1,0 54,55 A7,7 0 1,0 54,41 Z M50.5,53 H57.5 V67 H50.5 Z" fill="#FFFFFF" />
+              </svg>
+              <span style="font-size:14px;font-weight:600;color:#dce6f7;">KingstonPass Hardware Security Key</span>
+            </div>
+          </div>
+
+          <div class="proof-strip">
+            <div class="proof-item">
+              <h3 data-i18n="proof1_t">تشفير محلي 100%</h3>
+              <p data-i18n="proof1_d">لا توجد خوادم أو سحابة؛ كل مفاتيحك محمية داخل فلاشتك فقط.</p>
+            </div>
+            <div class="proof-item">
+              <h3 data-i18n="proof2_t">ملف واحد لكل الأجهزة</h3>
+              <p id="proof2-desc">نفس ملف <bdi dir="ltr" class="mono-inline">.kingston_vault.enc</bdi> ونواة <bdi dir="ltr" class="mono-inline">vault_core</bdi> المشتركة.</p>
+            </div>
+            <div class="proof-item">
+              <h3 data-i18n="proof3_t">معيار FIDO2 / ES256</h3>
+              <p data-i18n="proof3_d">توقيع رقمي ECDSA P-256 مع تشفير AES-256-GCM وبصمة الجهاز.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="downloads" class="band-alt">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <p class="kicker" data-i18n="dl_kicker">التنزيلات المباشرة · أحدث إصدار</p>
+              <h2 data-i18n="dl_title">اختر نسختك حسب النظام</h2>
+            </div>
+            <div class="section-meta" dir="ltr">
+              <span id="dl-tag">v1.0.0</span> · <span id="dl-host">kingston.zmrt.online</span>
+            </div>
+          </div>
+
+          <div class="dl-grid">
+            <!-- Android + ChromeOS + Tablet Card -->
+            <div class="card col-7 android-card" id="card-android">
+              <div class="android-main">
+                <div class="card-kicker">
+                  <svg viewBox="0 0 24 24" fill="#5ADBC6" aria-hidden="true">
+                    <path d="M17.52 9.21l1.46-2.53a.5.5 0 0 0-.87-.5l-1.5 2.59a8.75 8.75 0 0 0-9.22 0l-1.5-2.59a.5.5 0 0 0-.87.5l1.46 2.53A7.58 7.58 0 0 0 3 15.4h18a7.58 7.58 0 0 0-3.48-6.19zM8.5 13a1 1 0 1 1 1-1 1 1 0 0 1-1 1zm7 0a1 1 0 1 1 1-1 1 1 0 0 1-1 1z" />
+                  </svg>
+                  <span dir="ltr">Android · ChromeOS · Tablets <span id="size-android"></span></span>
+                </div>
+                <h3 data-i18n="android_t">أندرويد والأجهزة اللوحية</h3>
+                <p data-i18n="android_d">يتكامل مع مدير بيانات الاعتماد الرسمي في أندرويد ويدعم واجهة سطح المكتب على ChromeOS والشاشات اللوحية مع التعرّف التلقائي على فلاشة Kingston فور توصيلها.</p>
+                <div class="btn-row">
+                  <a id="play-store-link" href="https://play.google.com/store/apps/details?id=com.zaidhb.kingstonpass" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                    Google Play
+                  </a>
+                  <a href="/download/android" class="btn btn-outline" data-i18n="android_apk">تنزيل APK مباشر</a>
+                </div>
+              </div>
+              <div class="qr-box">
+                <div class="qr-frame" role="img" aria-label="QR Code for Google Play">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 41 41" shape-rendering="crispEdges"><path fill="#FFFFFF" d="M0 0h41v41H0z"/><path stroke="#0B1220" d="M2 2.5h7m2 0h2m1 0h3m1 0h1m1 0h1m1 0h4m1 0h1m2 0h1m1 0h7M2 3.5h1m5 0h1m2 0h3m2 0h1m1 0h4m5 0h4m1 0h1m5 0h1M2 4.5h1m1 0h3m1 0h1m1 0h2m3 0h1m5 0h4m1 0h1m1 0h1m3 0h1m1 0h3m1 0h1M2 5.5h1m1 0h3m1 0h1m1 0h1m2 0h2m2 0h1m1 0h4m1 0h1m2 0h2m3 0h1m1 0h3m1 0h1M2 6.5h1m1 0h3m1 0h1m1 0h1m1 0h1m1 0h1m5 0h6m1 0h1m2 0h1m1 0h1m1 0h3m1 0h1M2 7.5h1m5 0h1m1 0h2m1 0h2m2 0h2m1 0h1m8 0h2m1 0h1m5 0h1M2 8.5h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7M10 9.5h1m1 0h1m1 0h1m1 0h2m5 0h3m2 0h1m1 0h1M2 10.5h1m1 0h5m4 0h2m2 0h1m2 0h1m1 0h1m1 0h5m3 0h5M2 11.5h2m1 0h3m1 0h1m2 0h1m1 0h1m2 0h3m3 0h3m4 0h1m2 0h1m3 0h1M7 12.5h3m3 0h2m4 0h1m2 0h3m1 0h4m2 0h1m1 0h2m1 0h2M3 13.5h4m4 0h2m2 0h2m1 0h1m4 0h1m2 0h1m1 0h1m1 0h1m1 0h1m1 0h2m2 0h1M2 14.5h1m1 0h1m1 0h5m3 0h3m1 0h2m2 0h1m1 0h1m1 0h3m2 0h4m1 0h3M2 15.5h1m1 0h4m1 0h1m1 0h1m2 0h3m1 0h6m1 0h3m2 0h1m2 0h1M3 16.5h2m3 0h1m1 0h2m3 0h1m1 0h1m1 0h1m7 0h4m1 0h4m1 0h2M3 17.5h2m1 0h2m3 0h1m1 0h1m2 0h5m2 0h2m5 0h5m2 0h2M2 18.5h1m1 0h1m2 0h4m3 0h1m1 0h1m1 0h1m4 0h1m1 0h1m1 0h3m1 0h4m1 0h1M3 19.5h1m1 0h1m1 0h1m2 0h1m1 0h4m1 0h1m2 0h1m1 0h1m2 0h1m1 0h1m5 0h1m2 0h2M5 20.5h5m4 0h5m2 0h1m2 0h1m1 0h1m1 0h2m1 0h1m2 0h1m2 0h2M2 21.5h3m5 0h2m1 0h2m2 0h1m2 0h6m6 0h3m3 0h1M2 22.5h2m1 0h1m2 0h1m5 0h1m2 0h1m1 0h1m1 0h2m1 0h6m1 0h2m1 0h3M3 23.5h2m1 0h1m2 0h2m3 0h3m1 0h1m1 0h3m1 0h2m4 0h1m4 0h1M2 24.5h2m1 0h7m2 0h1m2 0h2m1 0h1m1 0h1m1 0h1m2 0h3m3 0h3m1 0h2M5 25.5h1m1 0h1m1 0h1m2 0h4m1 0h1m7 0h1m2 0h1m1 0h5m2 0h1M2 26.5h3m2 0h2m3 0h1m7 0h1m1 0h7m2 0h2m1 0h1m1 0h2M2 27.5h1m1 0h2m1 0h1m3 0h8m4 0h1m1 0h1m2 0h1m1 0h1m4 0h1M2 28.5h1m1 0h3m1 0h1m5 0h3m5 0h1m5 0h2m2 0h2m2 0h3M2 29.5h1m2 0h2m2 0h3m1 0h1m4 0h1m4 0h1m1 0h1m2 0h2m1 0h4m2 0h2M2 30.5h1m1 0h2m1 0h4m2 0h3m3 0h1m4 0h4m2 0h9M10 31.5h4m1 0h2m1 0h2m1 0h3m1 0h1m3 0h2m3 0h2m1 0h1M2 32.5h7m2 0h1m2 0h1m1 0h4m2 0h2m3 0h1m2 0h1m1 0h1m1 0h1m1 0h1m1 0h1M2 33.5h1m5 0h1m1 0h2m1 0h2m1 0h2m1 0h8m1 0h3m3 0h2m1 0h1M2 34.5h1m1 0h3m1 0h1m1 0h2m5 0h2m2 0h1m1 0h1m2 0h9m1 0h1m1 0h1M2 35.5h1m1 0h3m1 0h1m1 0h1m1 0h4m1 0h1m2 0h1m1 0h4m1 0h2m2 0h2m1 0h1m1 0h1m1 0h1M2 36.5h1m1 0h3m1 0h1m1 0h3m2 0h1m1 0h2m2 0h1m1 0h2m1 0h6m4 0h3M2 37.5h1m5 0h1m3 0h2m1 0h3m2 0h5m4 0h4m1 0h1m3 0h1M2 38.5h7m1 0h2m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m4 0h3m3 0h1m1 0h5"/></svg>
+                </div>
+                <span class="qr-caption" data-i18n="qr_caption">امسح الرمز بهاتفك للتحميل من المتجر</span>
+              </div>
+            </div>
+
+            <!-- Windows Card -->
+            <div class="card col-5 win-card" id="card-windows">
+              <div>
+                <div class="card-kicker">
+                  <svg viewBox="0 0 24 24" fill="#60A5FA" aria-hidden="true">
+                    <path d="M3 4.5L11.2 3.3V11.3H3V4.5zm9.2-1.35L21 2v9.3h-8.8V3.15zM3 12.7h8.2v8L3 19.5v-6.8zm9.2 0H21V22l-8.8-1.2v-8.1z" />
+                  </svg>
+                  <span dir="ltr">Windows 10 / 11 · x64 <span id="size-windows"></span></span>
+                </div>
+                <h3 data-i18n="win_t">ويندوز</h3>
+                <p data-i18n="win_d">يكتشف فلاشة Kingston تلقائياً فور توصيلها (حتى بعد فتح نافذة المتصفح) ويجلب التحديثات مباشرة من هذا الموقع.</p>
+              </div>
+              <div>
+                <div class="btn-row" style="width:100%">
+                  <a href="/download/windows" class="btn btn-white" style="flex:1 1 160px;width:auto" data-i18n="win_exe">تنزيل المثبت (.exe)</a>
+                  <a id="ms-store-link" href="https://apps.microsoft.com/search?query=KingstonPass" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="flex:1 1 150px">
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+                      <path d="M3 4.5L11.2 3.3V11.3H3V4.5zm9.2-1.35L21 2v9.3h-8.8V3.15zM3 12.7h8.2v8L3 19.5v-6.8zm9.2 0H21V22l-8.8-1.2v-8.1z" />
+                    </svg>
+                    <span>Microsoft Store</span>
+                  </a>
+                </div>
+                <div class="win-links">
+                  <a href="/download/windows?portable=1" data-i18n="win_portable">نسخة محمولة (.exe)</a>
+                  <a href="/download/extension" data-i18n="win_ext">إضافة المتصفح (.zip)</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- macOS & Linux CLI Card -->
+            <div class="card col-12 cli-card" id="card-unix">
+              <div class="cli-top">
+                <div>
+                  <div class="cli-kicker">
+                    <svg viewBox="0 0 24 24" fill="#DCE6F7" aria-hidden="true">
+                      <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.32c.68-.83 1.14-1.98 1.01-3.13-.98.04-2.17.65-2.87 1.48-.63.73-1.18 1.91-1.03 3.03 1.09.09 2.21-.55 2.89-1.38z" />
+                    </svg>
+                    <span>·</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="#5ADBC6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M5 7l5 5-5 5" />
+                      <path d="M12 19h7" />
+                    </svg>
+                    <span dir="ltr">macOS / Linux</span>
+                    <span>·</span>
+                    <span data-i18n="unix_kicker">أمر واحد يتحدث تلقائياً لأحدث نسخة</span>
+                  </div>
+                  <h3 data-i18n="unix_t">التثبيت والتحديث الفوري لنظامي macOS و Linux</h3>
+                </div>
+
+                <div class="tabs" role="tablist">
+                  <button type="button" class="tab active" data-tab="auto" data-i18n="tab_auto">تلقائي (الأحدث)</button>
+                  <button type="button" class="tab" data-tab="deb">Ubuntu / Debian</button>
+                  <button type="button" class="tab" data-tab="dmg">macOS DMG</button>
+                </div>
+              </div>
+
+              <div class="cmd-bar">
+                <code id="cli-code">curl -fsSL https://kingston.zmrt.online/install.sh | sh</code>
+                <button type="button" id="copy-btn" class="btn btn-primary btn-sm" data-i18n="copy_cmd">نسخ الأمر</button>
+              </div>
+
+              <div class="cli-foot">
+                <span data-i18n="unix_note">يسحب أحدث إصدار من مستودع GitHub الخاص عبر Cloudflare Worker دون كشف التوكن. أعد تشغيل نفس الأمر للتحديث.</span>
+                <div class="cli-direct">
+                  <a href="/download/linux">AppImage <span id="size-linux"></span></a>
+                  <a href="/download/linux?pkg=deb">.deb</a>
+                  <a href="/download/macos">.dmg <span id="size-macos"></span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="how-it-works" class="band-dark">
+        <div class="wrap">
+          <div style="max-width: 560px; margin-bottom: 40px;">
+            <p class="kicker" data-i18n="how_kicker">كيف يعمل</p>
+            <h2 data-i18n="how_title">ثلاث خطوات وتدخل بأمان</h2>
+          </div>
+          <div class="steps">
+            <div class="step">
+              <p class="step-num">01</p>
+              <h3 data-i18n="s1_t">وصّل فلاشة Kingston</h3>
+              <p data-i18n="s1_d">يتعرّف التطبيق تلقائياً على الفلاشة عبر USB OTG على الهاتف أو منفذ الحاسوب، حتى لو وصلتها بعد فتح نافذة تسجيل الدخول.</p>
+            </div>
+            <div class="step">
+              <p class="step-num">02</p>
+              <h3 data-i18n="s2_t">أكّد ببصمتك</h3>
+              <p data-i18n="s2_d">عند إنشاء أو استخدام مفتاح مرور، يطلب التطبيق بصمة الجهاز فقط ثم يوقّع الطلب محلياً من الفلاشة بعد استقرار القراءة.</p>
+            </div>
+            <div class="step">
+              <p class="step-num">03</p>
+              <h3 data-i18n="s3_t">انقل نفس الفلاشة لأي جهاز</h3>
+              <p id="s3-desc">نفس مفاتيح أندرويد تظهر وتعمل فوراً على ويندوز وماك ولينكس من ملف <bdi dir="ltr" class="mono-inline">.kingston_vault.enc</bdi>.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="comparison" class="band-alt">
+        <div class="wrap">
+          <div style="max-width: 700px; margin-bottom: 32px;">
+            <p class="kicker" data-i18n="cmp_kicker">حل مشكلة التكلفة والاحتكار العتادي</p>
+            <h2 data-i18n="cmp_title">لماذا فلاشة Kingston بدل مفاتيح الأمان الباهظة؟</h2>
+            <p style="margin: 12px 0 0; font-size: 14.5px; color: var(--muted); line-height: 1.7;" data-i18n="cmp_sub">
+              بدل دفع 50–95$ لكل مفتاح YubiKey أو انتظار شحن Google Titan، يحوّل KingstonPass فلاشتك المتوفرة في كل مكان إلى خزنة مفاتيح مرور مشفّرة ومحلية بالكامل.
+            </p>
+          </div>
+
+          <table class="compat-table">
+            <thead>
+              <tr>
+                <th data-i18n="cmp_col_sol">الحل الأمني</th>
+                <th data-i18n="cmp_col_cost">التكلفة التقريبية</th>
+                <th data-i18n="cmp_col_avail">التوافر والنسخ الاحتياطي</th>
+                <th data-i18n="cmp_col_cloud">الخصوصية وتخزين المفاتيح</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="strong">KingstonPass + Kingston USB</td>
+                <td style="color:var(--mint);font-weight:600" data-i18n="cmp_kp_cost">مجاني + فلاشة (~$6–$10)</td>
+                <td data-i18n="cmp_kp_avail">فلاشة متوفرة في أي متجر + نسخ احتياطي سهل</td>
+                <td data-i18n="cmp_kp_cloud">محلي 100% بتشفير AES-256-GCM و ES256 بدون سحابة</td>
+              </tr>
+              <tr>
+                <td class="strong"><bdi dir="ltr">YubiKey 5 / Bio</bdi></td>
+                <td><bdi dir="ltr">$50 – $95+</bdi></td>
+                <td data-i18n="cmp_yb_avail">شحن خاص ومكلف عند شراء مفتاح احتياطي ثانٍ</td>
+                <td data-i18n="cmp_yb_cloud">شريحة عتادية محلية بسعة مفاتيح محدودة</td>
+              </tr>
+              <tr>
+                <td class="strong"><bdi dir="ltr">Google Titan / Nitrokey</bdi></td>
+                <td><bdi dir="ltr">$30 – $65</bdi></td>
+                <td data-i18n="cmp_gt_avail">غير متاح رسمياً في جميع الدول وبحاجة طلب مسبق</td>
+                <td data-i18n="cmp_gt_cloud">مفتاح مخصص أحادي الغرض بدون خزنة ملفات</td>
+              </tr>
+              <tr>
+                <td class="strong" data-i18n="cmp_cm_name">مديرو كلمات المرور السحابية</td>
+                <td data-i18n="cmp_cm_cost">اشتراك شهري أو قيود مجانية</td>
+                <td data-i18n="cmp_cm_avail">تعتمد على الإنترنت وحساب سحابي موحّد</td>
+                <td data-i18n="cmp_cm_cloud">تُزامن المفاتيح على خوادم خارجية (Bitwarden / iCloud)</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <div class="compat-mobile">
+            <div class="compat-row">
+              <div class="compat-row-top"><strong><bdi dir="ltr">KingstonPass + USB</bdi></strong><span style="font-size:12px;font-weight:600;color:var(--mint);white-space:nowrap" data-i18n="cmp_kp_cost">مجاني + فلاشة (~$6–$10)</span></div>
+              <p data-i18n="cmp_kp_avail">فلاشة متوفرة في أي متجر + نسخ احتياطي سهل</p>
+              <p data-i18n="cmp_kp_cloud">محلي 100% بتشفير AES-256-GCM و ES256 بدون سحابة</p>
+            </div>
+            <div class="compat-row">
+              <div class="compat-row-top"><strong><bdi dir="ltr">YubiKey 5 / Bio</bdi></strong><span style="font-size:12px;color:var(--muted);white-space:nowrap"><bdi dir="ltr">$50 – $95+</bdi></span></div>
+              <p data-i18n="cmp_yb_avail">شحن خاص ومكلف عند شراء مفتاح احتياطي ثانٍ</p>
+            </div>
+            <div class="compat-row">
+              <div class="compat-row-top"><strong><bdi dir="ltr">Google Titan / Nitrokey</bdi></strong><span style="font-size:12px;color:var(--muted);white-space:nowrap"><bdi dir="ltr">$30 – $65</bdi></span></div>
+              <p data-i18n="cmp_gt_avail">غير متاح رسمياً في جميع الدول وبحاجة طلب مسبق</p>
+            </div>
+            <div class="compat-row">
+              <div class="compat-row-top"><strong data-i18n="cmp_cm_name">مديرو كلمات المرور السحابية</strong><span style="font-size:12px;color:var(--muted);white-space:nowrap" data-i18n="cmp_cm_cost">اشتراك شهري أو قيود مجانية</span></div>
+              <p data-i18n="cmp_cm_cloud">تُزامن المفاتيح على خوادم خارجية (Bitwarden / iCloud)</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="compatibility" class="band-dark">
+        <div class="wrap">
+          <div style="max-width: 560px; margin-bottom: 32px;">
+            <p class="kicker" data-i18n="compat_kicker">التوافق</p>
+            <h2 data-i18n="compat_title">مقارنة النسخ المدعومة</h2>
+          </div>
+
+          <table class="compat-table">
+            <thead>
+              <tr>
+                <th data-i18n="th_os">النظام</th>
+                <th data-i18n="th_pkg">الحزمة</th>
+                <th data-i18n="th_vault">ملف الخزنة</th>
+                <th data-i18n="th_auth">آلية المصادقة</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="strong"><bdi dir="ltr">Android / ChromeOS / Tablets</bdi></td>
+                <td><bdi dir="ltr">Google Play / APK</bdi></td>
+                <td class="mono"><bdi dir="ltr">.kingston_vault.enc</bdi></td>
+                <td data-i18n="auth_android">مدير بيانات الاعتماد في النظام + البصمة</td>
+              </tr>
+              <tr>
+                <td class="strong"><bdi dir="ltr">Windows 10 / 11</bdi></td>
+                <td><bdi dir="ltr">Setup .exe / Portable</bdi></td>
+                <td class="mono"><bdi dir="ltr">.kingston_vault.enc</bdi></td>
+                <td data-i18n="auth_win">إضافة المتصفح + بصمة Windows Hello</td>
+              </tr>
+              <tr>
+                <td class="strong"><bdi dir="ltr">macOS</bdi></td>
+                <td><bdi dir="ltr">CLI / .dmg</bdi></td>
+                <td class="mono"><bdi dir="ltr">.kingston_vault.enc</bdi></td>
+                <td data-i18n="auth_unix">نواة Rust المشتركة + قراءة الفلاشة</td>
+              </tr>
+              <tr>
+                <td class="strong"><bdi dir="ltr">Linux</bdi></td>
+                <td><bdi dir="ltr">CLI / AppImage / .deb</bdi></td>
+                <td class="mono"><bdi dir="ltr">.kingston_vault.enc</bdi></td>
+                <td data-i18n="auth_unix">نواة Rust المشتركة + قراءة الفلاشة</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <div class="compat-mobile">
+            <div class="compat-row">
+              <div class="compat-row-top"><strong>Android / ChromeOS</strong><span style="font-size:12px;color:var(--muted)">Google Play / APK</span></div>
+              <p data-i18n="auth_android">مدير بيانات الاعتماد في النظام + البصمة</p>
+              <p class="mono-inline" dir="ltr" style="font-size:12px;color:var(--mint)">.kingston_vault.enc</p>
+            </div>
+            <div class="compat-row">
+              <div class="compat-row-top"><strong>Windows 10 / 11</strong><span style="font-size:12px;color:var(--muted)">Setup .exe / Portable</span></div>
+              <p data-i18n="auth_win">إضافة المتصفح + بصمة Windows Hello</p>
+              <p class="mono-inline" dir="ltr" style="font-size:12px;color:var(--mint)">.kingston_vault.enc</p>
+            </div>
+            <div class="compat-row">
+              <div class="compat-row-top"><strong>macOS</strong><span style="font-size:12px;color:var(--muted)">CLI / .dmg</span></div>
+              <p data-i18n="auth_unix">نواة Rust المشتركة + قراءة الفلاشة</p>
+              <p class="mono-inline" dir="ltr" style="font-size:12px;color:var(--mint)">.kingston_vault.enc</p>
+            </div>
+            <div class="compat-row">
+              <div class="compat-row-top"><strong>Linux</strong><span style="font-size:12px;color:var(--muted)">CLI / AppImage / .deb</span></div>
+              <p data-i18n="auth_unix">نواة Rust المشتركة + قراءة الفلاشة</p>
+              <p class="mono-inline" dir="ltr" style="font-size:12px;color:var(--mint)">.kingston_vault.enc</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="faq" class="band-alt">
+        <div class="wrap faq-wrap">
+          <div style="text-align: center; margin-bottom: 36px;">
+            <p class="kicker" data-i18n="faq_kicker">الأسئلة الشائعة</p>
+            <h2 data-i18n="faq_title">إجابات واضحة ومباشرة</h2>
+          </div>
+          <div class="faq-list">
+            <div class="faq-item open">
+              <button type="button" class="faq-q">
+                <span data-i18n="q5">كيف يحل KingstonPass مشكلة ارتفاع سعر مفاتيح الأمان مثل YubiKey و Google Titan؟</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+              </button>
+              <p class="faq-a" data-i18n="a5">تتجاوز تكلفة مفاتيح الأمان المخصصة مثل YubiKey 5 حاجز 50–95 دولاراً للمفتاح الواحد وتحتاج مفتاحاً ثانياً للطوارئ. بدلاً من ذلك، يستخدم KingstonPass أي فلاشة Kingston USB متوفرة محلياً بسعر بسيط ويحوّلها إلى خزنة مفاتيح مرور عتادية بتشفير AES-256-GCM وتوقيع ES256 بدون أي رسوم.</p>
+            </div>
+            <div class="faq-item">
+              <button type="button" class="faq-q">
+                <span data-i18n="q6">كيف أحول فلاشة USB عادية إلى مفتاح أمان لمفاتيح المرور (Passkeys)؟</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+              </button>
+              <p class="faq-a" data-i18n="a6">بعد تثبيت التطبيق على أندرويد أو ويندوز أو ماك أو لينكس، وصّل فلاشة Kingston فقط: ينشئ التطبيق تلقائياً ملف خزنة مخفي ومشفّر (.kingston_vault.enc) مرتبطاً بهوية الفلاشة ويوقّع طلبات تسجيل الدخول WebAuthn ورموز 2FA محلياً بمجرد تأكيد بصمتك.</p>
+            </div>
+            <div class="faq-item">
+              <button type="button" class="faq-q">
+                <span data-i18n="q1">هل مفاتيح المرور التي أنشئها على أندرويد تعمل على ويندوز وماك ولينكس؟</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+              </button>
+              <p class="faq-a" data-i18n="a1">نعم مباشرة. جميع النسخ تعتمد نفس مكتبة التشفير vault_core المكتوبة بـ Rust وتقرأ وتكتب نفس ملف .kingston_vault.enc داخل فلاشة Kingston.</p>
+            </div>
+            <div class="faq-item">
+              <button type="button" class="faq-q">
+                <span data-i18n="q2">هل يظهر KingstonPass داخل نافذة Windows 11 Hello الرسمية تلقائياً؟</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+              </button>
+              <p class="faq-a" data-i18n="a2">لا يظهر داخل قائمة مايكروسوفت الأصلية بجانب Bitwarden تلقائياً حتى تتوفر حزمة MSIX موقّعة رقمياً تنفّذ خادم IPluginAuthenticator COM. حالياً يعمل التطبيق فعلياً وبشكل كامل عبر إضافة المتصفح والجسر المحلي وبصمة Windows Hello.</p>
+            </div>
+            <div class="faq-item">
+              <button type="button" class="faq-q">
+                <span data-i18n="q3">كيف يعمل التثبيت والتحديث بأمر واحد على macOS و Linux رغم أن المستودع خاص؟</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+              </button>
+              <p class="faq-a" data-i18n="a3">يمر الأمر عبر Cloudflare Worker يحفظ رمز GitHub كسرّ مشفّر على الخادم فقط ولا يكشفه للمستخدم. عند إصدار نسخة جديدة على GitHub، تعيد تشغيل نفس الأمر فيُحمّل أحدث نسخة تلقائياً.</p>
+            </div>
+            <div class="faq-item">
+              <button type="button" class="faq-q">
+                <span data-i18n="q4">هل تُرفع أي مفاتيح مرور أو بيانات شخصية إلى خوادم zmrt.online؟</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+              </button>
+              <p class="faq-a" data-i18n="a4">لا. المفاتيح المشفّرة تبقى حصرياً داخل فلاشة USB الخاصة بك بتشفير AES-256-GCM ومفاتيح ECDSA P-256 (ES256).</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap foot-inner">
+        <div class="brand" style="font-size: 14px;">
+          <svg class="brand-mark" style="width: 24px; height: 24px;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" aria-hidden="true">
+            <rect width="108" height="108" rx="24" fill="#0B101B" />
+            <circle cx="54" cy="54" r="54" fill="#175DDC" fill-opacity="0.24" />
+            <path d="M54,22 L78,31 V53 C78,69 67.5,81.5 54,86 C40.5,81.5 30,69 30,53 V31 Z" fill="#175DDC" />
+            <path d="M54,26 L73,33.5 V53 C73,66 64.5,76.8 54,80.8 Z" fill="#60A5FA" fill-opacity="0.35" />
+            <path d="M54,41 A7,7 0 1,0 54,55 A7,7 0 1,0 54,41 Z M50.5,53 H57.5 V67 H50.5 Z" fill="#FFFFFF" />
+          </svg>
+          <span>KingstonPass</span>
+          <span style="color: var(--subtle); font-weight: 400;" dir="ltr">· <span id="foot-tag">v1.0.0</span></span>
+        </div>
+        <div class="foot-links">
+          <a href="/privacy" target="_blank" rel="noopener noreferrer" data-i18n="privacy_link">سياسة الخصوصية</a>
+          <a href="/terms" target="_blank" rel="noopener noreferrer" data-i18n="terms_link">شروط الاستخدام</a>
+          <a href="mailto:support@zmrt.online" dir="ltr">support@zmrt.online</a>
+          <a href="https://play.google.com/store/search?q=pub:zaidbnihani&c=apps" target="_blank" rel="noopener noreferrer" data-i18n="more_apps">المزيد من التطبيقات</a>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      (() => {
+        const origin = location.protocol.startsWith('http') ? location.origin : 'https://kingston.zmrt.online';
+        const hostEl = document.getElementById('dl-host');
+        if (hostEl) hostEl.textContent = origin.replace(/^https?:\/\//, '');
+
+        const commands = {
+          auto: `curl -fsSL ${origin}/install.sh | sh`,
+          deb: `curl -fL "${origin}/download/linux?pkg=deb" -o kingstonpass.deb && sudo dpkg -i kingstonpass.deb`,
+          dmg: `curl -fL "${origin}/download/macos" -o KingstonPass.dmg && open KingstonPass.dmg`,
+        };
+        let activeTab = 'auto';
+        let lang = 'ar';
+
+        const copyBtn = document.getElementById('copy-btn');
+        const cliCode = document.getElementById('cli-code');
+        cliCode.textContent = commands.auto;
+
+        document.querySelectorAll('.tab').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            document.querySelectorAll('.tab').forEach((t) => t.classList.remove('active'));
+            btn.classList.add('active');
+            activeTab = btn.dataset.tab;
+            cliCode.textContent = commands[activeTab];
+          });
+        });
+
+        copyBtn.addEventListener('click', async () => {
+          try {
+            await navigator.clipboard.writeText(commands[activeTab]);
+            copyBtn.textContent = lang === 'ar' ? 'تم النسخ' : 'Copied';
+            setTimeout(() => {
+              copyBtn.textContent = lang === 'ar' ? 'نسخ الأمر' : 'Copy command';
+            }, 1800);
+          } catch {}
+        });
+
+        document.querySelectorAll('.faq-q').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const item = btn.closest('.faq-item');
+            item.classList.toggle('open');
+          });
+        });
+
+        const ua = navigator.userAgent.toLowerCase();
+        const osKey = ua.includes('android') ? 'android'
+          : ua.includes('win') ? 'windows'
+          : (ua.includes('mac os') || ua.includes('macintosh')) ? 'macos'
+          : ua.includes('linux') ? 'linux' : 'other';
+
+        if (osKey === 'android') {
+          document.getElementById('card-android')?.classList.add('is-highlighted');
+          const ps = document.getElementById('play-store-link');
+          if (ps) {
+            ps.href = 'intent://details?id=com.zaidhb.kingstonpass#Intent;scheme=market;package=com.android.vending;end';
+            ps.removeAttribute('target');
+          }
+        } else if (osKey === 'windows') {
+          document.getElementById('card-windows')?.classList.add('is-highlighted');
+        } else if (osKey === 'macos' || osKey === 'linux') {
+          document.getElementById('card-unix')?.classList.add('is-highlighted');
+        }
+
+        const fmtSize = (b) => b > 0 ? `· ${(b / (1024 * 1024)).toFixed(b >= 104857600 ? 0 : 1)} MB` : '';
+        if (location.protocol.startsWith('http')) {
+          fetch('/api/latest')
+            .then((r) => r.ok ? r.json() : null)
+            .then((data) => {
+              if (!data || !data.tag) return;
+              ['release-tag', 'dl-tag', 'foot-tag'].forEach((id) => {
+                const el = document.getElementById(id);
+                if (el) el.textContent = data.tag;
+              });
+              (data.assets || []).forEach((a) => {
+                const el = document.getElementById(`size-${a.platform}`);
+                if (el && a.size) el.textContent = fmtSize(a.size);
+              });
+            })
+            .catch(() => {});
+        }
+
+        const dict = {
+          en: {
+            nav_downloads: 'Downloads', nav_how: 'How it works', nav_compare: 'Compare', nav_compat: 'Compatibility', nav_faq: 'FAQ', nav_privacy: 'Privacy', nav_cta: 'Download',
+            meta_os: 'Android · ChromeOS · Windows · macOS · Linux',
+            hero_title: 'Your passkeys on your USB drive. Everywhere you sign in.',
+            hero_lead: 'Turn any standard Kingston USB flash drive into a hardware-bound FIDO2 passkey & 2FA key without paying $50–$95+ for dedicated keys like YubiKey or Google Titan — sharing one local encrypted vault across Android, ChromeOS, Windows, macOS, and Linux.',
+            hero_cta: 'Download KingstonPass',
+            proof1_t: '100% Local Encryption', proof1_d: 'Zero cloud sync. Every private key remains strictly on your USB drive.',
+            proof2_t: 'One Vault Across Every OS',
+            proof3_t: 'FIDO2 / ES256 Standard', proof3_d: 'ECDSA P-256 hardware assertions encrypted with AES-256-GCM and device biometrics.',
+            dl_kicker: 'Direct Downloads · Latest Release', dl_title: 'Choose your platform',
+            android_t: 'Android & Tablets', android_d: 'Integrates natively with Android Credential Manager and supports desktop ChromeOS and tablet layouts with automatic USB detection.',
+            android_apk: 'Download APK', qr_caption: 'Scan with phone camera to open Play Store',
+            win_t: 'Windows', win_d: 'Auto-detects your Kingston USB drive even after the browser prompt opens, and checks for updates directly from this site.',
+            win_exe: 'Download Installer (.exe)', win_portable: 'Portable (.exe)', win_ext: 'Browser Extension (.zip)',
+            unix_kicker: 'One command, always installs latest release', unix_t: 'One-Line CLI Installer for macOS & Linux',
+            tab_auto: 'Auto (Latest)', copy_cmd: 'Copy command',
+            unix_note: 'Streams the latest private GitHub release via your Cloudflare Worker without exposing tokens. Re-run anytime to update.',
+            how_kicker: 'How it works', how_title: 'Three steps to hardware sign-in',
+            s1_t: 'Insert your Kingston USB drive', s1_d: 'Both mobile (USB OTG) and desktop apps detect the drive automatically, even when plugged in after the sign-in prompt opens.',
+            s2_t: 'Approve with biometrics', s2_d: 'Every passkey request is authorized with your device biometric prompt and signed locally after the USB volume finishes mounting.',
+            s3_t: 'Carry one vault everywhere',
+            cmp_kicker: 'Solving high hardware-key cost', cmp_title: 'Why Kingston USB instead of costly security keys?',
+            cmp_sub: 'Instead of paying $50–$95+ per YubiKey or waiting for scarce Google Titan shipping, KingstonPass turns an everyday Kingston flash drive into a hardware-bound FIDO2 passkey vault.',
+            cmp_col_sol: 'Solution', cmp_col_cost: 'Approx. Cost', cmp_col_avail: 'Availability & Backup', cmp_col_cloud: 'Privacy & Key Storage',
+            cmp_kp_cost: 'Free app + USB (~$6–$10)', cmp_kp_avail: 'Available in any local store; easy encrypted backup', cmp_kp_cloud: '100% local AES-256-GCM + ES256, zero cloud',
+            cmp_yb_avail: 'Special-order shipping; pricey duplicate backup key', cmp_yb_cloud: 'Dedicated secure chip with fixed slot limits',
+            cmp_gt_avail: 'Limited regional availability; separate key required', cmp_gt_cloud: 'Single-purpose dongle without general storage',
+            cmp_cm_name: 'Cloud Passkey Managers', cmp_cm_cost: 'Subscription or cloud lock-in', cmp_cm_avail: 'Requires online account sync', cmp_cm_cloud: 'Credentials synced to vendor cloud (Bitwarden / iCloud)',
+            compat_kicker: 'Compatibility', compat_title: 'Supported platforms at a glance',
+            th_os: 'Platform', th_pkg: 'Package', th_vault: 'Vault Format', th_auth: 'Signing Flow',
+            auth_android: 'Native Credential Manager + Biometrics', auth_win: 'Browser extension + Windows Hello', auth_unix: 'Shared Rust core + USB vault',
+            faq_kicker: 'FAQ', faq_title: 'Straight answers',
+            q5: 'How does KingstonPass solve the high price of hardware keys like YubiKey or Google Titan?',
+            a5: 'Dedicated hardware keys such as YubiKey 5 cost $50–$95+ per key (doubled when keeping a spare). KingstonPass turns any widely available Kingston USB flash drive (~$6–$10) into a cross-OS passkey & TOTP vault using AES-256-GCM and ES256.',
+            q6: 'How do I convert a regular USB flash drive into a passkey security key?',
+            a6: 'Install KingstonPass on Android, Windows, macOS, or Linux and plug in your Kingston drive. The app automatically initializes the hidden encrypted .kingston_vault.enc vault bound to your drive and signs WebAuthn assertions locally after biometric approval.',
+            q1: 'Do passkeys created on Android work on Windows, macOS, and Linux?',
+            a1: 'Yes, immediately. Every platform compiles the exact same Rust vault_core crate and reads/writes the same .kingston_vault.enc file on your Kingston USB drive.',
+            q2: 'Does KingstonPass appear inside the native Windows 11 Hello picker yet?',
+            a2: 'Not automatically beside Bitwarden until packaged as a signed MSIX implementing Microsoft’s IPluginAuthenticator COM server. Today, the Chromium extension + local bridge + Windows Hello works for real.',
+            q3: 'How does the one-line installer pull from a private GitHub repository?',
+            a3: 'Requests flow through a Cloudflare Worker holding GITHUB_TOKEN solely as an encrypted server-side secret. Re-running the same command always fetches the newest release.',
+            q4: 'Are any passkeys ever uploaded to the cloud?',
+            a4: 'Never. Every credential stays encrypted locally on your USB drive using AES-256-GCM and ES256 signatures.',
+            privacy_link: 'Privacy Policy', terms_link: 'Terms of Use', more_apps: 'More Apps',
+          },
+          ar: {
+            nav_downloads: 'التنزيلات', nav_how: 'طريقة العمل', nav_compare: 'المقارنة', nav_compat: 'التوافق', nav_faq: 'الأسئلة الشائعة', nav_privacy: 'الخصوصية', nav_cta: 'تنزيل الآن',
+            meta_os: 'أندرويد · ChromeOS · ويندوز · macOS · Linux',
+            hero_title: 'مفاتيح مرورك على فلاشتك. معك على كل نظام.',
+            hero_lead: 'حوّل فلاشة Kingston USB إلى مفتاح أمان عتادي لمفاتيح المرور (Passkeys) والمصادقة الثنائية بدون تكلفة المفاتيح الباهظة مثل YubiKey و Google Titan — بنفس ملف التشفير المحلي على أندرويد و ChromeOS وويندوز و macOS و Linux.',
+            hero_cta: 'تنزيل KingstonPass',
+            proof1_t: 'تشفير محلي 100%', proof1_d: 'لا توجد خوادم أو سحابة؛ كل مفاتيحك محمية داخل فلاشتك فقط.',
+            proof2_t: 'ملف واحد لكل الأجهزة',
+            proof3_t: 'معيار FIDO2 / ES256', proof3_d: 'توقيع رقمي ECDSA P-256 مع تشفير AES-256-GCM وبصمة الجهاز.',
+            dl_kicker: 'التنزيلات المباشرة · أحدث إصدار', dl_title: 'اختر نسختك حسب النظام',
+            android_t: 'أندرويد والأجهزة اللوحية', android_d: 'يتكامل مع مدير بيانات الاعتماد الرسمي في أندرويد ويدعم واجهة سطح المكتب على ChromeOS والشاشات اللوحية مع التعرّف التلقائي على فلاشة Kingston فور توصيلها.',
+            android_apk: 'تنزيل APK مباشر', qr_caption: 'امسح الرمز بهاتفك للتحميل من المتجر',
+            win_t: 'ويندوز', win_d: 'يكتشف فلاشة Kingston تلقائياً فور توصيلها (حتى بعد فتح نافذة المتصفح) ويجلب التحديثات مباشرة من هذا الموقع.',
+            win_exe: 'تنزيل المثبت (.exe)', win_portable: 'نسخة محمولة (.exe)', win_ext: 'إضافة المتصفح (.zip)',
+            unix_kicker: 'أمر واحد يتحدث تلقائياً لأحدث نسخة', unix_t: 'التثبيت والتحديث الفوري لنظامي macOS و Linux',
+            tab_auto: 'تلقائي (الأحدث)', copy_cmd: 'نسخ الأمر',
+            unix_note: 'يسحب أحدث إصدار من مستودع GitHub الخاص عبر Cloudflare Worker دون كشف التوكن. أعد تشغيل نفس الأمر للتحديث.',
+            how_kicker: 'كيف يعمل', how_title: 'ثلاث خطوات وتدخل بأمان',
+            s1_t: 'وصّل فلاشة Kingston', s1_d: 'يتعرّف التطبيق تلقائياً على الفلاشة عبر USB OTG على الهاتف أو منفذ الحاسوب، حتى لو وصلتها بعد فتح نافذة تسجيل الدخول.',
+            s2_t: 'أكّد ببصمتك', s2_d: 'عند إنشاء أو استخدام مفتاح مرور، يطلب التطبيق بصمة الجهاز فقط ثم يوقّع الطلب محلياً من الفلاشة بعد استقرار القراءة.',
+            s3_t: 'انقل نفس الفلاشة لأي جهاز',
+            cmp_kicker: 'حل مشكلة التكلفة والاحتكار العتادي', cmp_title: 'لماذا فلاشة Kingston بدل مفاتيح الأمان الباهظة؟',
+            cmp_sub: 'بدل دفع 50–95$ لكل مفتاح YubiKey أو انتظار شحن Google Titan، يحوّل KingstonPass فلاشتك المتوفرة في كل مكان إلى خزنة مفاتيح مرور مشفّرة ومحلية بالكامل.',
+            cmp_col_sol: 'الحل الأمني', cmp_col_cost: 'التكلفة التقريبية', cmp_col_avail: 'التوافر والنسخ الاحتياطي', cmp_col_cloud: 'الخصوصية وتخزين المفاتيح',
+            cmp_kp_cost: 'مجاني + فلاشة (~$6–$10)', cmp_kp_avail: 'فلاشة متوفرة في أي متجر + نسخ احتياطي سهل', cmp_kp_cloud: 'محلي 100% بتشفير AES-256-GCM و ES256 بدون سحابة',
+            cmp_yb_avail: 'شحن خاص ومكلف عند شراء مفتاح احتياطي ثانٍ', cmp_yb_cloud: 'شريحة عتادية محلية بسعة مفاتيح محدودة',
+            cmp_gt_avail: 'غير متاح رسمياً في جميع الدول وبحاجة طلب مسبق', cmp_gt_cloud: 'مفتاح مخصص أحادي الغرض بدون خزنة ملفات',
+            cmp_cm_name: 'مديرو كلمات المرور السحابية', cmp_cm_cost: 'اشتراك شهري أو قيود مجانية', cmp_cm_avail: 'تعتمد على الإنترنت وحساب سحابي موحّد', cmp_cm_cloud: 'تُزامن المفاتيح على خوادم خارجية (Bitwarden / iCloud)',
+            compat_kicker: 'التوافق', compat_title: 'مقارنة النسخ المدعومة',
+            th_os: 'النظام', th_pkg: 'الحزمة', th_vault: 'ملف الخزنة', th_auth: 'آلية المصادقة',
+            auth_android: 'مدير بيانات الاعتماد في النظام + البصمة', auth_win: 'إضافة المتصفح + بصمة Windows Hello', auth_unix: 'نواة Rust المشتركة + قراءة الفلاشة',
+            faq_kicker: 'الأسئلة الشائعة', faq_title: 'إجابات واضحة ومباشرة',
+            q5: 'كيف يحل KingstonPass مشكلة ارتفاع سعر مفاتيح الأمان مثل YubiKey و Google Titan؟',
+            a5: 'تتجاوز تكلفة مفاتيح الأمان المخصصة مثل YubiKey 5 حاجز 50–95 دولاراً للمفتاح الواحد وتحتاج مفتاحاً ثانياً للطوارئ. بدلاً من ذلك، يستخدم KingstonPass أي فلاشة Kingston USB متوفرة محلياً بسعر بسيط ويحوّلها إلى خزنة مفاتيح مرور عتادية بتشفير AES-256-GCM وتوقيع ES256 بدون أي رسوم.',
+            q6: 'كيف أحول فلاشة USB عادية إلى مفتاح أمان لمفاتيح المرور (Passkeys)؟',
+            a6: 'بعد تثبيت التطبيق على أندرويد أو ويندوز أو ماك أو لينكس، وصّل فلاشة Kingston فقط: ينشئ التطبيق تلقائياً ملف خزنة مخفي ومشفّر (.kingston_vault.enc) مرتبطاً بهوية الفلاشة ويوقّع طلبات تسجيل الدخول WebAuthn ورموز 2FA محلياً بمجرد تأكيد بصمتك.',
+            q1: 'هل مفاتيح المرور التي أنشئها على أندرويد تعمل على ويندوز وماك ولينكس؟',
+            a1: 'نعم مباشرة. جميع النسخ تعتمد نفس مكتبة التشفير vault_core المكتوبة بـ Rust وتقرأ وتكتب نفس ملف .kingston_vault.enc داخل فلاشة Kingston.',
+            q2: 'هل يظهر KingstonPass داخل نافذة Windows 11 Hello الرسمية تلقائياً؟',
+            a2: 'لا يظهر داخل قائمة مايكروسوفت الأصلية بجانب Bitwarden تلقائياً حتى تتوفر حزمة MSIX موقّعة رقمياً تنفّذ خادم IPluginAuthenticator COM. حالياً يعمل التطبيق فعلياً وبشكل كامل عبر إضافة المتصفح والجسر المحلي وبصمة Windows Hello.',
+            q3: 'كيف يعمل التثبيت والتحديث بأمر واحد على macOS و Linux رغم أن المستودع خاص؟',
+            a3: 'يمر الأمر عبر Cloudflare Worker يحفظ رمز GitHub كسرّ مشفّر على الخادم فقط ولا يكشفه للمستخدم. عند إصدار نسخة جديدة على GitHub، تعيد تشغيل نفس الأمر فيُحمّل أحدث نسخة تلقائياً.',
+            q4: 'هل تُرفع أي مفاتيح مرور أو بيانات شخصية إلى خوادم zmrt.online؟',
+            a4: 'لا. المفاتيح المشفّرة تبقى حصرياً داخل فلاشة USB الخاصة بك بتشفير AES-256-GCM ومفاتيح ECDSA P-256 (ES256).',
+            privacy_link: 'سياسة الخصوصية', terms_link: 'شروط الاستخدام', more_apps: 'المزيد من التطبيقات',
+          }
+        };
+
+        const langBtn = document.getElementById('lang-toggle');
+        langBtn.addEventListener('click', () => {
+          lang = lang === 'ar' ? 'en' : 'ar';
+          document.documentElement.lang = lang;
+          document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+          langBtn.textContent = lang === 'ar' ? 'English' : 'العربية';
+          const d = dict[lang];
+          document.querySelectorAll('[data-i18n]').forEach((el) => {
+            const key = el.getAttribute('data-i18n');
+            if (d[key]) el.textContent = d[key];
+          });
+          document.getElementById('proof2-desc').innerHTML = lang === 'ar'
+            ? 'نفس ملف <bdi dir="ltr" class="mono-inline">.kingston_vault.enc</bdi> ونواة <bdi dir="ltr" class="mono-inline">vault_core</bdi> المشتركة.'
+            : 'Same <bdi dir="ltr" class="mono-inline">.kingston_vault.enc</bdi> file powered by one shared Rust <bdi dir="ltr" class="mono-inline">vault_core</bdi> crate.';
+          document.getElementById('s3-desc').innerHTML = lang === 'ar'
+            ? 'نفس مفاتيح أندرويد تظهر وتعمل فوراً على ويندوز وماك ولينكس من ملف <bdi dir="ltr" class="mono-inline">.kingston_vault.enc</bdi>.'
+            : 'Every passkey created on Android immediately works on Windows, macOS, and Linux from <bdi dir="ltr" class="mono-inline">.kingston_vault.enc</bdi>.';
+        });
+      })();
+    </script>
+  </body>
+</html>
