@@ -11,6 +11,8 @@
 - `public/privacy.html`: صفحة سياسة الخصوصية (عربي + إنجليزي).
 - `public/terms.html`: صفحة شروط الاستخدام (عربي + إنجليزي).
 - `public/hero-dark.jpg`, `public/android-qr.svg`, `public/favicon.svg`: الصور والأيقونات الجاهزة.
+- `public/_worker.js` و `public/_routes.json`: لتشغيل جميع مسارات `/download/*` و `/api/*` تلقائياً حتى عند الرفع على **Cloudflare Pages** (بدل خطأ 404).
+- `public/.assetsignore`: يمنع رفع `_worker.js` و `_routes.json` كملفات عامة عند النشر عبر **Cloudflare Workers** (`wrangler deploy`).
 
 > الحزمة المضغوطة `kingston-zmrt-online.zip` **لا تحتوي على أي توكنات أو أسرار**.
 
@@ -44,6 +46,7 @@
 - شروط الاستخدام: `https://kingston.zmrt.online/terms.html` (أو `/terms`)
 - أمر تثبيت وتحديث Linux & macOS: `curl -fsSL https://kingston.zmrt.online/install.sh | sh`
 - فحص أحدث إصدار (يستخدمه تطبيق ويندوز): `https://kingston.zmrt.online/api/latest`
+- قائمة جميع الإصدارات والملفات المتاحة: `https://kingston.zmrt.online/api/list`
 - Android APK: `https://kingston.zmrt.online/download/android`
 - Windows Installer: `https://kingston.zmrt.online/download/windows`
 - Windows Portable: `https://kingston.zmrt.online/download/windows?portable=1`
